@@ -9,7 +9,7 @@ Initial release of **KopSystem** by DimAsisst.
 - **Multi-Sheet Batch AutoPlot (`AUTOPLOT`)** to PDF, PNG/JPG, or printer.
 
 ### Installation
-1. Download **`KopSystem-v1.0.0-AutoCAD-Win64.zip`** below *(ignore the auto-generated Source code archives)*.
+1. Download **`KopSystem_v1.0.0`** below *(ignore the auto-generated Source code archives)*.
 2. Right-click the `.zip` → **Properties** → check **Unblock** (if present) → **OK**.
 3. Extract `KopSystem.bundle` into `C:\ProgramData\Autodesk\ApplicationPlugins\`.
 4. Restart AutoCAD and open the **KopSystem** Ribbon tab.

@@ -117,3 +117,18 @@ Plot all detected or generated KopSystem sheets at once in the exact reading ord
 4. Extract the `KopSystem.bundle` folder into:
    ```text
    C:\ProgramData\Autodesk\ApplicationPlugins\
+   ```
+5. Restart AutoCAD. KopSystem loads automatically and adds the **KopSystem** tab to the Ribbon.
+
+### Uninstallation
+Close AutoCAD and remove `KopSystem.bundle` from `C:\ProgramData\Autodesk\ApplicationPlugins\` (or uninstall via **Windows Settings → Apps** if installed using the Autodesk App Store installer).
+
+> Your custom JSON presets and `.dwg` templates are stored in `%AppData%\KopSystem\` and stay safe across updates or reinstallations.
+
+---
+
+## Support & License
+
+- **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/dimasisstdev-extn/KopSystem_EXTN/issues)
+- **Email Support:** `dimasisst.dev@gmail.com`
+- **License:** Copyright © 2026 **DimAsisst**. All Rights Reserved. Closed-source proprietary software—see [LICENSE](LICENSE) for full terms.

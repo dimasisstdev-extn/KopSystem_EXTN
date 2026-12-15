@@ -1,4 +1,6 @@
 <div align="center">
+> **Download:** Currently available via **[GitHub Releases](https://github.com/dimasisstdev-extn/KopSystem_EXTN/releases/latest)** (`KopSystem-v1.0.0-AutoCAD-Win64.zip`).  
+> **Autodesk App Store:** *Coming soon* — a signed `.msi` installer will be published once the submission is live.
 
 # KopSystem for AutoCAD
 

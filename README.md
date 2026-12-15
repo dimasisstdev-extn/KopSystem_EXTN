@@ -9,7 +9,7 @@
 ![Offline](https://img.shields.io/badge/Mode-100%25%20Offline-2EA44F?style=for-the-badge)
 ![Release](https://img.shields.io/badge/Release-v1.0.0-blue?style=for-the-badge)
 
-[**Download Latest Release**](https://github.com/USERNAME/NAMA-REPO/releases/latest) • [**Tutorials**](#tutorials--walkthrough) • [**Commands**](#command-reference) • [**Installation**](#installation) • [**Report a Bug**](https://github.com/USERNAME/NAMA-REPO/issues)
+[**Download Latest Release**](https://github.com/USERNAME/NAMA-REPO/releases/latest) • [**Tutorials**](#tutorials--walkthrough) • [**Commands**](#command-reference) • [**Installation**](#installation) • [**Report a Bug**](https://github.com/dimasisstdev-extn/KopSystem_EXTN/issues)
 
 </div>
 

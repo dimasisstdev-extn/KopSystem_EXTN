@@ -72,7 +72,7 @@ Plot all detected or generated KopSystem sheets at once in the exact reading ord
 4. Filter or organize sheets if needed, select your output format (**Single Merged PDF**, **Individual PDFs**, **Custom PDF Groups**, **PNG/JPG**, or **Physical Printer**), and click **Plot**.
 
 <p align="center">
-  <img src="docs/images/autoplot-demo.gif" alt="KopSystem AUTOPLOT Tutorial" width="850" />
+  <img src="docs/images/autoplot-ui.gif" alt="KopSystem AUTOPLOT Tutorial" width="850" />
 </p>
 
 ---

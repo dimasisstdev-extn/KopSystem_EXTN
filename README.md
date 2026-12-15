@@ -110,7 +110,7 @@ Plot all detected or generated KopSystem sheets at once in the exact reading ord
 ## Installation
 
 1. Close AutoCAD completely.
-2. Go to the **[Releases](https://github.com/USERNAME/NAMA-REPO/releases/latest)** page and download **`KopSystem-v1.0.0-AutoCAD-Win64.zip`** under **Assets** *(do not download the auto-generated "Source code" files)*.
+2. Go to the **[Releases](https://github.com/dimasisstdev-extn/KopSystem_EXTN/releases/latest)** page and download **`KopSystem-v1.0.0-AutoCAD-Win64.zip`** under **Assets** *(do not download the auto-generated "Source code" files)*.
 3. *(Important)* Right-click the downloaded `.zip` → **Properties** → check **Unblock** (if shown) → click **OK**.
 4. Extract the `KopSystem.bundle` folder into:
    ```text

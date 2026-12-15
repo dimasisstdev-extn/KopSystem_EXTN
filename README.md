@@ -17,7 +17,7 @@
 
 ## Overview
 
-**KopSystem** (by **DimAssist**) streamlines title block drafting, legacy drawing cleanup, and multi-sheet plotting inside AutoCAD ModelSpace—completely **100% offline** with no external accounts or cloud uploads.
+**KopSystem** (by **DimAsisst**) streamlines title block drafting, legacy drawing cleanup, and multi-sheet plotting inside AutoCAD ModelSpace—completely **100% offline** with no external accounts or cloud uploads.
 
 - **Standardized Drafting:** Build ISO 5457 sheets (`A0`–`A4`) in `MM`, `CM`, or `M` with native AutoCAD Tables and dynamic scale text.
 - **Offline Smart Detection:** Embedded encrypted ONNX model + geometric cell analysis detects drawing scales on legacy title blocks locally.

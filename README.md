@@ -16,4 +16,4 @@ Initial release of **KopSystem** by DimAsisst.
 
 ### File Checksum (SHA-256)
 ```text
-<tempel hasil hash SHA-256 di sini>
+8D61996A7EDEFAD90287DB2CC29C21B2BE7F5EF2F2ACFE3FA75550D82913F1CB

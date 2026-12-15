@@ -1,4 +1,4 @@
-> **Download:** Currently available via this repository
+> **Download:** Currently available via this repository.
 > **Autodesk App Store:** *Coming soon* — a signed `.msi` installer will be published once the submission is live.
 <div align="center">
 
